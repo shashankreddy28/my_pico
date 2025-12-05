@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Pico LED Control</title>
+    <style>
+      body { font-family: sans-serif; padding: 1rem; }
+      .status { margin: 1rem 0; font-weight: bold; }
+      .btn { padding: .6rem 1.2rem; border: 0; background:#007acc; color: #fff; border-radius: 6px; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <h2>Pico Onboard LED</h2>
+    <p class="status">Current state: <span id="state">{{LED_STATE}}</span></p>
+
+    <!-- toggle uses GET to /toggle so no JS required -->
+    <form action="/toggle" method="get">
+      <button class="btn" type="submit">Toggle</button>
+    </form>
+
+    <hr>
+    <p><a href="/config.html">Configure Wi-Fi</a></p>
+  </body>
+</html>
